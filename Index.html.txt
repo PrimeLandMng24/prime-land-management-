@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prime Land Management LLC</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            line-height: 1.6;
+        }
+        header {
+            background: #2e5d34;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+        nav {
+            background: #1f3f24;
+            padding: 10px;
+            text-align: center;
+        }
+        nav a {
+            color: white;
+            margin: 0 15px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+        section {
+            padding: 40px;
+        }
+        .hero {
+            background: url('your-image.jpg') no-repeat center/cover;
+            color: white;
+            text-align: center;
+            padding: 80px 20px;
+        }
+        .services {
+            background: #f4f4f4;
+        }
+        footer {
+            background: #2e5d34;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+        .btn {
+            display: inline-block;
+            background: #4CAF50;
+            color: white;
+            padding: 10px 20px;
+            margin-top: 15px;
+            text-decoration: none;
+            border-radius: 5px;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Prime Land Management LLC</h1>
+    <p>Professional Land Clearing & Forestry Mulching</p>
+</header>
+
+<nav>
+    <a href="#about">About</a>
+    <a href="#services">Services</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<section class="hero">
+    <h2>Efficient. Reliable. Land Clearing Done Right.</h2>
+    <p>Serving Kingwood, WV and surrounding areas</p>
+    <a href="#contact" class="btn">Get a Free Estimate</a>
+</section>
+
+<section id="about">
+    <h2>About Us</h2>
+    <p>
+        Prime Land Management LLC is a locally owned land clearing company based in Kingwood, West Virginia.
+        We specialize in forestry mulching and provide efficient, environmentally friendly solutions for
+        clearing land without the need for burning or hauling debris.
+    </p>
+    <p>
+        Whether you're preparing property for construction, managing overgrowth, or maintaining trails,
+        we deliver professional results with the right equipment and expertise.
+    </p>
+</section>
+
+<section id="services" class="services">
+    <h2>Our Services</h2>
+    <ul>
+        <li>Forestry Mulching</li>
+        <li>Land Clearing</li>
+        <li>Brush & Overgrowth Removal</li>
+        <li>Trail & Property Maintenance</li>
+        <li>Lot & Site Preparation</li>
+    </ul>
+</section>
+
+<section id="contact">
+    <h2>Contact Us</h2>
+    <p>📍 Kingwood, WV</p>
+    <p>📞 Phone: (Your Phone Number)</p>
+    <p>📧 Email: (Your Email Address)</p>
+    <p>Reach out today for a free estimate or consultation.</p>
+    <a href="mailto:youremail@example.com" class="btn">Email Us</a>
+</section>
+
+<footer>
+    <p>&copy; 2026 Prime Land Management LLC. All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>
